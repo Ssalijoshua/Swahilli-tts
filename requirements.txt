@@ -1,7 +1,8 @@
+fastapi
+uvicorn
 torch
 transformers
 numpy
 scipy
-runpod
 safetensors
-
+accelerate
